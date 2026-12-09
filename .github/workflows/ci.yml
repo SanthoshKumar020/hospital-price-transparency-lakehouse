@@ -32,6 +32,9 @@ jobs:
           python-version: "3.12"
       - name: Install Airflow
         run: pip install "apache-airflow==3.0.6"
+      - name: Install project dependencies
+        # The DAG imports hpt_lakehouse, which needs PySpark + Delta.
+        run: pip install -r requirements.txt
       - name: Validate DAG parses
         run: |
           python -c "from airflow.models import DagBag; b = DagBag(dag_folder='dags', include_examples=False); assert not b.import_errors, b.import_errors; print('DAGs OK:', list(b.dags))"
