@@ -40,6 +40,13 @@ every load incremental and re-runnable.
 | Do better hospitals charge more? | No clear link: a 3-star hospital averages **$6,819** per procedure, a 4-star one **$3,196**. |
 | What moved between snapshots? | **720 price points changed** Oct → Dec 2026; biggest mover **+86%** (CT abdomen, Medicaid, $874 → $1,625). |
 
+## How it runs
+
+- **Schedule:** weekly Airflow DAG (`bronze_ingest` → `silver_clean` → `gold_model`), `dags/hpt_mrf_pipeline.py`.
+- **Incremental:** the Bronze ingest manifest records `(source_file, snapshot_date)` — a re-run loads nothing twice, and a new snapshot loads only its own files.
+- **Idempotent:** Silver writes use Delta `replaceWhere` on `snapshot_date`; re-running a snapshot rewrites only that snapshot's partition.
+- **Quality:** 5 DQ checks on Silver prices (not-null, uniqueness, ranges). Latest verified run (Dec snapshot): **5/5 PASS on 792 rows, 4 rows quarantined** (invalid CPT, negative price, negotiated > gross, bad date). Full report in `data/outputs/dq_report.json` after a run.
+
 ## Architecture
 
 ```mermaid
