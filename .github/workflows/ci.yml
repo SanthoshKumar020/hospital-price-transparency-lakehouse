@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Lint
+        run: ruff check src tests scripts main.py dags
+      - name: Tests
+        run: python -m pytest -q
+
+  dag-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Airflow
+        run: pip install "apache-airflow==3.0.6"
+      - name: Validate DAG parses
+        run: |
+          python -c "from airflow.models import DagBag; b = DagBag(dag_folder='dags', include_examples=False); assert not b.import_errors, b.import_errors; print('DAGs OK:', list(b.dags))"

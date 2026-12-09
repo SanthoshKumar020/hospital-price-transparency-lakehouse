@@ -1,0 +1,73 @@
+hospital_id,hospital_name,code_type,code,description,payer,plan,gross_charge,cash_price,negotiated_rate,setting,effective_date
+H002,Lakeside Community Hospital,CPT,70553,MRI brain with and without contrast,Aetna,Standard,3141.77,1796.63,2399.52,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70553,MRI brain with and without contrast,UnitedHealthcare,PPO,3141.77,1796.63,2296.13,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70553,MRI brain with and without contrast,Blue Cross Blue Shield,Standard,3141.77,1796.63,2575.11,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70553,MRI brain with and without contrast,Cigna,Standard,3141.77,1796.63,2740.84,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70553,MRI brain with and without contrast,Medicare,Standard,3141.77,1796.63,1650.47,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70553,MRI brain with and without contrast,Medicaid,HMO,3141.77,1796.63,1302.85,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70551,MRI brain without contrast,Aetna,Standard,2272.56,1495.61,2142.73,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70551,MRI brain without contrast,UnitedHealthcare,Standard,2272.56,1495.61,1673.94,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70551,MRI brain without contrast,Blue Cross Blue Shield,PPO,2272.56,1495.61,1977.9,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70551,MRI brain without contrast,Cigna,PPO,2272.56,1495.61,1996.53,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70551,MRI brain without contrast,Medicare,Standard,2272.56,1495.61,1169.06,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,70551,MRI brain without contrast,Medicaid,PPO,2272.56,1495.61,999.43,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,74177,CT abdomen and pelvis with contrast,Aetna,PPO,2281.81,1462.64,2008.49,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,74177,CT abdomen and pelvis with contrast,UnitedHealthcare,HMO,2281.81,1462.64,2096.97,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,74177,CT abdomen and pelvis with contrast,Blue Cross Blue Shield,HMO,2281.81,1462.64,2088.92,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,74177,CT abdomen and pelvis with contrast,Cigna,PPO,2281.81,1462.64,1629.34,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,74177,CT abdomen and pelvis with contrast,Medicare,PPO,2281.81,1462.64,1111.26,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,74177,CT abdomen and pelvis with contrast,Medicaid,Standard,2281.81,1462.64,1110.96,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,71046,"Chest X-ray, 2 views",Aetna,Standard,392.98,274.93,287.48,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,71046,"Chest X-ray, 2 views",UnitedHealthcare,PPO,392.98,274.93,318.56,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,71046,"Chest X-ray, 2 views",Blue Cross Blue Shield,HMO,392.98,274.93,310.2,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,71046,"Chest X-ray, 2 views",Cigna,HMO,392.98,274.93,274.15,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,71046,"Chest X-ray, 2 views",Medicare,Standard,392.98,274.93,181.42,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,71046,"Chest X-ray, 2 views",Medicaid,Standard,392.98,274.93,196.99,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,76700,"Ultrasound, abdominal, complete",Aetna,HMO,611.18,350.8,474.66,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,76700,"Ultrasound, abdominal, complete",UnitedHealthcare,HMO,611.18,350.8,433.17,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,76700,"Ultrasound, abdominal, complete",Blue Cross Blue Shield,Standard,611.18,350.8,522.44,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,76700,"Ultrasound, abdominal, complete",Cigna,HMO,611.18,350.8,491.6,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,76700,"Ultrasound, abdominal, complete",Medicare,PPO,611.18,350.8,372.15,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,76700,"Ultrasound, abdominal, complete",Medicaid,Standard,611.18,350.8,305.87,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,80053,Comprehensive metabolic panel,Aetna,Standard,208.18,125.56,182.05,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,80053,Comprehensive metabolic panel,UnitedHealthcare,PPO,208.18,125.56,166.67,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,80053,Comprehensive metabolic panel,Blue Cross Blue Shield,Standard,208.18,125.56,156.62,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,80053,Comprehensive metabolic panel,Cigna,HMO,208.18,125.56,187.29,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,80053,Comprehensive metabolic panel,Medicare,Standard,208.18,125.56,96.27,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,80053,Comprehensive metabolic panel,Medicaid,Standard,208.18,125.56,99.07,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,85025,Complete blood count with differential,Aetna,Standard,104.46,64.74,96.34,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,85025,Complete blood count with differential,UnitedHealthcare,PPO,104.46,64.74,79.67,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,85025,Complete blood count with differential,Blue Cross Blue Shield,PPO,104.46,64.74,100.12,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,85025,Complete blood count with differential,Cigna,HMO,104.46,64.74,77.99,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,85025,Complete blood count with differential,Medicare,HMO,104.46,64.74,56.4,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,85025,Complete blood count with differential,Medicaid,HMO,104.46,64.74,54.59,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,93000,"Electrocardiogram, routine",Aetna,Standard,241.91,165.15,188.89,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,93000,"Electrocardiogram, routine",UnitedHealthcare,Standard,241.91,165.15,208.85,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,93000,"Electrocardiogram, routine",Blue Cross Blue Shield,Standard,241.91,165.15,197.9,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,93000,"Electrocardiogram, routine",Cigna,HMO,241.91,165.15,175.71,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,93000,"Electrocardiogram, routine",Medicare,PPO,241.91,165.15,117.23,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,93000,"Electrocardiogram, routine",Medicaid,HMO,241.91,165.15,127.71,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,99213,"Office visit, established patient, level 3",Aetna,Standard,231.14,138.74,171.33,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,99213,"Office visit, established patient, level 3",UnitedHealthcare,PPO,231.14,138.74,203.97,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,99213,"Office visit, established patient, level 3",Blue Cross Blue Shield,Standard,231.14,138.74,173.56,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,99213,"Office visit, established patient, level 3",Cigna,Standard,231.14,138.74,189.57,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,99213,"Office visit, established patient, level 3",Medicare,PPO,231.14,138.74,110.36,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,99213,"Office visit, established patient, level 3",Medicaid,PPO,231.14,138.74,111.58,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,45378,"Colonoscopy, diagnostic",Aetna,Standard,2503.55,1381.79,2346.73,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,45378,"Colonoscopy, diagnostic",UnitedHealthcare,HMO,2503.55,1381.79,2250.35,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,45378,"Colonoscopy, diagnostic",Blue Cross Blue Shield,HMO,2503.55,1381.79,1900.21,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,45378,"Colonoscopy, diagnostic",Cigna,PPO,2503.55,1381.79,2023.25,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,45378,"Colonoscopy, diagnostic",Medicare,Standard,2503.55,1381.79,1309.52,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,45378,"Colonoscopy, diagnostic",Medicaid,Standard,2503.55,1381.79,1117.18,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,43239,Upper GI endoscopy with biopsy,Aetna,Standard,2612.84,1853.09,2421.46,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,43239,Upper GI endoscopy with biopsy,UnitedHealthcare,Standard,2612.84,1853.09,2221.06,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,43239,Upper GI endoscopy with biopsy,Blue Cross Blue Shield,HMO,2612.84,1853.09,2026.78,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,43239,Upper GI endoscopy with biopsy,Cigna,HMO,2612.84,1853.09,2284.95,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,43239,Upper GI endoscopy with biopsy,Medicare,PPO,2612.84,1853.09,1608.34,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,43239,Upper GI endoscopy with biopsy,Medicaid,HMO,2612.84,1853.09,1105.71,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,27447,Total knee arthroplasty,Aetna,Standard,38463.75,27806.26,35491.49,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,27447,Total knee arthroplasty,UnitedHealthcare,Standard,38463.75,27806.26,28442.38,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,27447,Total knee arthroplasty,Blue Cross Blue Shield,PPO,38463.75,27806.26,36371.19,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,27447,Total knee arthroplasty,Cigna,PPO,38463.75,27806.26,32943.88,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,27447,Total knee arthroplasty,Medicare,HMO,38463.75,27806.26,22610.05,outpatient,2026-10-01
+H002,Lakeside Community Hospital,CPT,27447,Total knee arthroplasty,Medicaid,PPO,38463.75,27806.26,16304.0,outpatient,2026-10-01

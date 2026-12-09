@@ -1,0 +1,5 @@
+hospital_id,hospital_name,code_type,code,description,payer,plan,gross_charge,cash_price,negotiated_rate,setting,effective_date
+H001,Riverside General Hospital,CPT,ABC12,Invalid code row,Aetna,Standard,500,300,400,outpatient,2026-10-01
+H001,Riverside General Hospital,CPT,70553,MRI brain with and without contrast,Cigna,Standard,2400,1500,-50,outpatient,2026-10-01
+H001,Riverside General Hospital,CPT,74177,CT abdomen and pelvis with contrast,UHC,PPO,1750,1100,1900,outpatient,2026-10-01
+H001,Riverside General Hospital,CPT,85025,Complete blood count with differential,Medicare,Standard,95,,,outpatient,2026-10-01

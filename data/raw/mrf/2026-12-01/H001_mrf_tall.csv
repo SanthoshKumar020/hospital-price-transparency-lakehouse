@@ -1,0 +1,73 @@
+hospital_id,hospital_name,code_type,code,description,payer,plan,gross_charge,cash_price,negotiated_rate,setting,effective_date
+H001,Riverside General Hospital,CPT,70553,MRI brain with and without contrast,Aetna,PPO,6450.7,4302.7,4692.72,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70553,MRI brain with and without contrast,UnitedHealthcare,HMO,6450.7,4302.7,4587.09,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70553,MRI brain with and without contrast,Blue Cross Blue Shield,Standard,6450.7,4302.7,6014.53,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70553,MRI brain with and without contrast,Cigna,HMO,6450.7,4302.7,5279.79,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70553,MRI brain with and without contrast,Medicare,PPO,6450.7,4302.7,3578.68,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70553,MRI brain with and without contrast,Medicaid,Standard,6450.7,4302.7,3270.08,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70551,MRI brain without contrast,Aetna,PPO,4539.79,3380.95,4494.39,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70551,MRI brain without contrast,UnitedHealthcare,HMO,4539.79,3380.95,3645.55,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70551,MRI brain without contrast,Blue Cross Blue Shield,HMO,4539.79,3380.95,4136.22,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70551,MRI brain without contrast,Cigna,PPO,4539.79,3380.95,3963.7,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70551,MRI brain without contrast,Medicare,HMO,4539.79,3380.95,2242.06,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,70551,MRI brain without contrast,Medicaid,Standard,4539.79,3380.95,2292.33,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,74177,CT abdomen and pelvis with contrast,Aetna,Standard,4701.98,3415.9,3599.41,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,74177,CT abdomen and pelvis with contrast,UnitedHealthcare,Standard,4701.98,3415.9,3583.36,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,74177,CT abdomen and pelvis with contrast,Blue Cross Blue Shield,HMO,4701.98,3415.9,4327.01,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,74177,CT abdomen and pelvis with contrast,Cigna,Standard,4701.98,3415.9,3534.44,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,74177,CT abdomen and pelvis with contrast,Medicare,PPO,4701.98,3415.9,2541.73,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,74177,CT abdomen and pelvis with contrast,Medicaid,PPO,4701.98,3415.9,1872.04,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,71046,"Chest X-ray, 2 views",Aetna,PPO,839.62,448.61,755.99,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,71046,"Chest X-ray, 2 views",UnitedHealthcare,PPO,839.62,448.61,767.51,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,71046,"Chest X-ray, 2 views",Blue Cross Blue Shield,Standard,839.62,448.61,784.91,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,71046,"Chest X-ray, 2 views",Cigna,PPO,839.62,448.61,592.06,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,71046,"Chest X-ray, 2 views",Medicare,PPO,839.62,448.61,457.06,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,71046,"Chest X-ray, 2 views",Medicaid,Standard,839.62,448.61,374.64,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,76700,"Ultrasound, abdominal, complete",Aetna,PPO,1384.51,951.3,1101.11,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,76700,"Ultrasound, abdominal, complete",UnitedHealthcare,Standard,1384.51,951.3,996.73,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,76700,"Ultrasound, abdominal, complete",Blue Cross Blue Shield,HMO,1384.51,951.3,1351.02,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,76700,"Ultrasound, abdominal, complete",Cigna,Standard,1384.51,951.3,1172.07,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,76700,"Ultrasound, abdominal, complete",Medicare,PPO,1384.51,951.3,748.07,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,76700,"Ultrasound, abdominal, complete",Medicaid,HMO,1384.51,951.3,776.63,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,80053,Comprehensive metabolic panel,Aetna,PPO,426.83,302.57,377.78,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,80053,Comprehensive metabolic panel,UnitedHealthcare,Standard,426.83,302.57,353.5,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,80053,Comprehensive metabolic panel,Blue Cross Blue Shield,HMO,426.83,302.57,351.51,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,80053,Comprehensive metabolic panel,Cigna,PPO,426.83,302.57,374.86,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,80053,Comprehensive metabolic panel,Medicare,Standard,426.83,302.57,243.11,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,80053,Comprehensive metabolic panel,Medicaid,PPO,426.83,302.57,153.31,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,85025,Complete blood count with differential,Aetna,HMO,233.36,155.89,188.56,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,85025,Complete blood count with differential,UnitedHealthcare,HMO,233.36,155.89,157.76,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,85025,Complete blood count with differential,Blue Cross Blue Shield,HMO,233.36,155.89,197.46,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,85025,Complete blood count with differential,Cigna,PPO,233.36,155.89,166.6,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,85025,Complete blood count with differential,Medicare,HMO,233.36,155.89,122.02,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,85025,Complete blood count with differential,Medicaid,Standard,233.36,155.89,118.59,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,93000,"Electrocardiogram, routine",Aetna,PPO,540.46,386.39,496.05,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,93000,"Electrocardiogram, routine",UnitedHealthcare,HMO,540.46,386.39,450.19,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,93000,"Electrocardiogram, routine",Blue Cross Blue Shield,Standard,540.46,386.39,466.74,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,93000,"Electrocardiogram, routine",Cigna,PPO,540.46,386.39,421.49,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,93000,"Electrocardiogram, routine",Medicare,Standard,540.46,386.39,296.31,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,93000,"Electrocardiogram, routine",Medicaid,Standard,540.46,386.39,334.35,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,99213,"Office visit, established patient, level 3",Aetna,PPO,495.36,269.7,369.55,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,99213,"Office visit, established patient, level 3",UnitedHealthcare,HMO,495.36,269.7,355.48,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,99213,"Office visit, established patient, level 3",Blue Cross Blue Shield,HMO,495.36,269.7,493.33,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,99213,"Office visit, established patient, level 3",Cigna,PPO,495.36,269.7,467.32,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,99213,"Office visit, established patient, level 3",Medicare,Standard,495.36,269.7,243.56,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,99213,"Office visit, established patient, level 3",Medicaid,HMO,495.36,269.7,297.4,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,45378,"Colonoscopy, diagnostic",Aetna,Standard,5663.67,3463.69,4688.61,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,45378,"Colonoscopy, diagnostic",UnitedHealthcare,PPO,5663.67,3463.69,4679.73,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,45378,"Colonoscopy, diagnostic",Blue Cross Blue Shield,PPO,5663.67,3463.69,5607.86,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,45378,"Colonoscopy, diagnostic",Cigna,PPO,5663.67,3463.69,4060.01,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,45378,"Colonoscopy, diagnostic",Medicare,HMO,5663.67,3463.69,3270.22,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,45378,"Colonoscopy, diagnostic",Medicaid,HMO,5663.67,3463.69,2486.73,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,43239,Upper GI endoscopy with biopsy,Aetna,PPO,4974.3,3305.78,4506.94,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,43239,Upper GI endoscopy with biopsy,UnitedHealthcare,PPO,4974.3,3305.78,3534.0,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,43239,Upper GI endoscopy with biopsy,Blue Cross Blue Shield,PPO,4974.3,3305.78,4044.17,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,43239,Upper GI endoscopy with biopsy,Cigna,PPO,4974.3,3305.78,3865.94,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,43239,Upper GI endoscopy with biopsy,Medicare,Standard,4974.3,3305.78,3008.07,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,43239,Upper GI endoscopy with biopsy,Medicaid,HMO,4974.3,3305.78,2322.99,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,27447,Total knee arthroplasty,Aetna,HMO,66873.52,46153.09,61407.5,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,27447,Total knee arthroplasty,UnitedHealthcare,Standard,66873.52,46153.09,61043.22,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,27447,Total knee arthroplasty,Blue Cross Blue Shield,Standard,66873.52,46153.09,64158.69,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,27447,Total knee arthroplasty,Cigna,PPO,66873.52,46153.09,58288.99,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,27447,Total knee arthroplasty,Medicare,HMO,66873.52,46153.09,31994.84,outpatient,2026-12-01
+H001,Riverside General Hospital,CPT,27447,Total knee arthroplasty,Medicaid,PPO,66873.52,46153.09,32147.62,outpatient,2026-12-01

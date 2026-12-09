@@ -1,0 +1,13 @@
+hospital_id,hospital_name,code_type,code,description,gross_charge,cash_price,setting,effective_date,Aetna,UnitedHealthcare,Blue Cross Blue Shield,Cigna,Medicare,Medicaid
+H006,Bayview Memorial Hospital,CPT,70553,MRI brain with and without contrast,5570.28,3671.64,outpatient,2026-12-01,5244.77,4344.04,4207.06,3830.45,3160.67,2439.49
+H006,Bayview Memorial Hospital,CPT,70551,MRI brain without contrast,4807.72,3317.92,outpatient,2026-12-01,3596.52,3776.29,4720.59,3364.71,2406.56,2583.59
+H006,Bayview Memorial Hospital,CPT,74177,CT abdomen and pelvis with contrast,4954.25,3484.56,outpatient,2026-12-01,4506.93,3981.43,4604.21,4267.43,2285.31,2586.19
+H006,Bayview Memorial Hospital,CPT,71046,"Chest X-ray, 2 views",852.86,452.8,outpatient,2026-12-01,701.04,672.18,724.18,761.88,506.58,398.9
+H006,Bayview Memorial Hospital,CPT,76700,"Ultrasound, abdominal, complete",1260.7,737.13,outpatient,2026-12-01,1157.54,991.63,1016.28,1036.75,877.37,513.69
+H006,Bayview Memorial Hospital,CPT,80053,Comprehensive metabolic panel,476.15,276.1,outpatient,2026-12-01,471.39,414.32,387.34,353.95,233.29,223.49
+H006,Bayview Memorial Hospital,CPT,85025,Complete blood count with differential,263.44,146.41,outpatient,2026-12-01,227.1,218.19,194.16,202.87,134.56,107.44
+H006,Bayview Memorial Hospital,CPT,93000,"Electrocardiogram, routine",537.42,333.66,outpatient,2026-12-01,506.5,496.39,443.71,381.08,310.06,279.15
+H006,Bayview Memorial Hospital,CPT,99213,"Office visit, established patient, level 3",472.34,285.57,outpatient,2026-12-01,394.32,408.35,467.62,374.91,237.89,228.31
+H006,Bayview Memorial Hospital,CPT,45378,"Colonoscopy, diagnostic",5371.38,3576.48,outpatient,2026-12-01,4429.55,3897.07,4083.31,4315.3,3189.49,2341.88
+H006,Bayview Memorial Hospital,CPT,43239,Upper GI endoscopy with biopsy,5462.69,3823.81,outpatient,2026-12-01,5052.47,5408.06,5399.63,3827.96,3090.92,2491.17
+H006,Bayview Memorial Hospital,CPT,27447,Total knee arthroplasty,67273.04,40580.8,outpatient,2026-12-01,58641.51,66600.31,60921.87,60543.09,31751.83,29764.49

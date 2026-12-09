@@ -1,0 +1,73 @@
+hospital_id,hospital_name,code_type,code,description,payer,plan,gross_charge,cash_price,negotiated_rate,setting,effective_date
+H005,Sunset Valley Hospital,CPT,70553,MRI brain with and without contrast,Aetna,Standard,5827.43,3715.64,4355.54,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70553,MRI brain with and without contrast,UnitedHealthcare,HMO,5827.43,3715.64,5769.16,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70553,MRI brain with and without contrast,Blue Cross Blue Shield,Standard,5827.43,3715.64,4464.85,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70553,MRI brain with and without contrast,Cigna,PPO,5827.43,3715.64,4219.4,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70553,MRI brain with and without contrast,Medicare,PPO,5827.43,3715.64,2743.96,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70553,MRI brain with and without contrast,Medicaid,HMO,5827.43,3715.64,2767.25,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70551,MRI brain without contrast,Aetna,HMO,5200.44,3477.69,4872.51,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70551,MRI brain without contrast,UnitedHealthcare,HMO,5200.44,3477.69,4330.39,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70551,MRI brain without contrast,Blue Cross Blue Shield,PPO,5200.44,3477.69,4710.65,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70551,MRI brain without contrast,Cigna,Standard,5200.44,3477.69,3823.11,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70551,MRI brain without contrast,Medicare,HMO,5200.44,3477.69,3633.86,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,70551,MRI brain without contrast,Medicaid,Standard,5200.44,3477.69,2275.29,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,74177,CT abdomen and pelvis with contrast,Aetna,HMO,4858.93,2990.14,4149.33,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,74177,CT abdomen and pelvis with contrast,UnitedHealthcare,PPO,4858.93,2990.14,4736.55,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,74177,CT abdomen and pelvis with contrast,Blue Cross Blue Shield,PPO,4858.93,2990.14,4257.39,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,74177,CT abdomen and pelvis with contrast,Cigna,HMO,4858.93,2990.14,3888.39,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,74177,CT abdomen and pelvis with contrast,Medicare,Standard,4858.93,2990.14,3004.86,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,74177,CT abdomen and pelvis with contrast,Medicaid,Standard,4858.93,2990.14,2223.18,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,71046,"Chest X-ray, 2 views",Aetna,PPO,865.59,537.64,817.16,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,71046,"Chest X-ray, 2 views",UnitedHealthcare,PPO,865.59,537.64,742.21,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,71046,"Chest X-ray, 2 views",Blue Cross Blue Shield,Standard,865.59,537.64,772.29,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,71046,"Chest X-ray, 2 views",Cigna,HMO,865.59,537.64,719.12,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,71046,"Chest X-ray, 2 views",Medicare,PPO,865.59,537.64,411.94,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,71046,"Chest X-ray, 2 views",Medicaid,PPO,865.59,537.64,410.47,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,76700,"Ultrasound, abdominal, complete",Aetna,PPO,1503.98,933.3,1104.11,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,76700,"Ultrasound, abdominal, complete",UnitedHealthcare,Standard,1503.98,933.3,1329.71,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,76700,"Ultrasound, abdominal, complete",Blue Cross Blue Shield,HMO,1503.98,933.3,1347.55,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,76700,"Ultrasound, abdominal, complete",Cigna,HMO,1503.98,933.3,1122.06,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,76700,"Ultrasound, abdominal, complete",Medicare,PPO,1503.98,933.3,741.2,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,76700,"Ultrasound, abdominal, complete",Medicaid,Standard,1503.98,933.3,747.8,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,80053,Comprehensive metabolic panel,Aetna,PPO,538.18,303.05,408.51,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,80053,Comprehensive metabolic panel,UnitedHealthcare,Standard,538.18,303.05,431.3,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,80053,Comprehensive metabolic panel,Blue Cross Blue Shield,HMO,538.18,303.05,472.89,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,80053,Comprehensive metabolic panel,Cigna,Standard,538.18,303.05,448.36,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,80053,Comprehensive metabolic panel,Medicare,PPO,538.18,303.05,276.74,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,80053,Comprehensive metabolic panel,Medicaid,HMO,538.18,303.05,223.16,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,85025,Complete blood count with differential,Aetna,HMO,269.49,159.32,215.08,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,85025,Complete blood count with differential,UnitedHealthcare,PPO,269.49,159.32,266.8,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,85025,Complete blood count with differential,Blue Cross Blue Shield,Standard,269.49,159.32,258.74,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,85025,Complete blood count with differential,Cigna,PPO,269.49,159.32,214.77,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,85025,Complete blood count with differential,Medicare,Standard,269.49,159.32,149.88,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,85025,Complete blood count with differential,Medicaid,HMO,269.49,159.32,139.75,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,93000,"Electrocardiogram, routine",Aetna,Standard,504.35,358.21,475.83,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,93000,"Electrocardiogram, routine",UnitedHealthcare,HMO,504.35,358.21,442.27,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,93000,"Electrocardiogram, routine",Blue Cross Blue Shield,HMO,504.35,358.21,417.77,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,93000,"Electrocardiogram, routine",Cigna,PPO,504.35,358.21,412.3,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,93000,"Electrocardiogram, routine",Medicare,HMO,504.35,358.21,274.28,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,93000,"Electrocardiogram, routine",Medicaid,Standard,504.35,358.21,303.01,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,99213,"Office visit, established patient, level 3",Aetna,HMO,545.79,351.19,494.52,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,99213,"Office visit, established patient, level 3",UnitedHealthcare,PPO,545.79,351.19,494.28,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,99213,"Office visit, established patient, level 3",Blue Cross Blue Shield,Standard,545.79,351.19,480.6,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,99213,"Office visit, established patient, level 3",Cigna,Standard,545.79,351.19,400.0,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,99213,"Office visit, established patient, level 3",Medicare,PPO,545.79,351.19,323.93,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,99213,"Office visit, established patient, level 3",Medicaid,Standard,545.79,351.19,270.21,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,45378,"Colonoscopy, diagnostic",Aetna,Standard,5618.97,3241.14,4235.49,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,45378,"Colonoscopy, diagnostic",UnitedHealthcare,Standard,5618.97,3241.14,4918.56,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,45378,"Colonoscopy, diagnostic",Blue Cross Blue Shield,PPO,5618.97,3241.14,5000.64,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,45378,"Colonoscopy, diagnostic",Cigna,HMO,5618.97,3241.14,4738.31,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,45378,"Colonoscopy, diagnostic",Medicare,Standard,5618.97,3241.14,2775.36,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,45378,"Colonoscopy, diagnostic",Medicaid,HMO,5618.97,3241.14,2711.75,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,43239,Upper GI endoscopy with biopsy,Aetna,Standard,4649.16,3228.82,4602.67,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,43239,Upper GI endoscopy with biopsy,UnitedHealthcare,Standard,4649.16,3228.82,4175.53,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,43239,Upper GI endoscopy with biopsy,Blue Cross Blue Shield,PPO,4649.16,3228.82,4267.55,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,43239,Upper GI endoscopy with biopsy,Cigna,PPO,4649.16,3228.82,4126.11,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,43239,Upper GI endoscopy with biopsy,Medicare,Standard,4649.16,3228.82,2278.68,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,43239,Upper GI endoscopy with biopsy,Medicaid,HMO,4649.16,3228.82,2510.27,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,27447,Total knee arthroplasty,Aetna,PPO,83593.2,61853.53,76002.99,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,27447,Total knee arthroplasty,UnitedHealthcare,PPO,83593.2,61853.53,64570.97,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,27447,Total knee arthroplasty,Blue Cross Blue Shield,PPO,83593.2,61853.53,79535.62,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,27447,Total knee arthroplasty,Cigna,PPO,83593.2,61853.53,56936.39,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,27447,Total knee arthroplasty,Medicare,PPO,83593.2,61853.53,47625.31,outpatient,2026-12-01
+H005,Sunset Valley Hospital,CPT,27447,Total knee arthroplasty,Medicaid,PPO,83593.2,61853.53,40126.45,outpatient,2026-12-01

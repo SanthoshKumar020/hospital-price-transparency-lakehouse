@@ -1,0 +1,13 @@
+hospital_id,hospital_name,code_type,code,description,gross_charge,cash_price,setting,effective_date,Aetna,UnitedHealthcare,Blue Cross Blue Shield,Cigna,Medicare,Medicaid
+H006,Bayview Memorial Hospital,CPT,70553,MRI brain with and without contrast,6266.99,4609.59,outpatient,2026-10-01,5781.89,4554.31,5654.19,5240.16,3407.0,2890.33
+H006,Bayview Memorial Hospital,CPT,70551,MRI brain without contrast,4311.55,3096.91,outpatient,2026-10-01,3561.91,3632.46,3770.86,3208.7,2140.61,2358.58
+H006,Bayview Memorial Hospital,CPT,74177,CT abdomen and pelvis with contrast,4213.94,2782.27,outpatient,2026-10-01,3218.78,3420.93,4070.69,3581.8,2139.75,1854.45
+H006,Bayview Memorial Hospital,CPT,71046,"Chest X-ray, 2 views",719.2,500.0,outpatient,2026-10-01,613.75,580.91,619.69,543.66,416.91,336.8
+H006,Bayview Memorial Hospital,CPT,76700,"Ultrasound, abdominal, complete",1328.35,780.71,outpatient,2026-10-01,1029.37,998.1,1010.76,1041.5,684.94,689.23
+H006,Bayview Memorial Hospital,CPT,80053,Comprehensive metabolic panel,482.34,279.96,outpatient,2026-10-01,361.29,372.87,467.17,338.57,218.31,222.6
+H006,Bayview Memorial Hospital,CPT,85025,Complete blood count with differential,254.74,147.97,outpatient,2026-10-01,229.2,197.29,216.37,220.96,151.85,138.35
+H006,Bayview Memorial Hospital,CPT,93000,"Electrocardiogram, routine",559.2,406.81,outpatient,2026-10-01,514.83,467.4,507.64,502.96,260.23,287.46
+H006,Bayview Memorial Hospital,CPT,99213,"Office visit, established patient, level 3",515.69,294.0,outpatient,2026-10-01,453.61,366.2,424.59,399.53,278.63,259.02
+H006,Bayview Memorial Hospital,CPT,45378,"Colonoscopy, diagnostic",4967.76,2906.21,outpatient,2026-10-01,4571.8,4224.03,4859.5,3631.84,2449.98,2484.01
+H006,Bayview Memorial Hospital,CPT,43239,Upper GI endoscopy with biopsy,5545.67,3566.15,outpatient,2026-10-01,4857.18,3972.08,5528.55,4550.59,3146.35,2921.43
+H006,Bayview Memorial Hospital,CPT,27447,Total knee arthroplasty,67782.9,42495.72,outpatient,2026-10-01,50466.42,55976.68,55850.95,50494.92,35063.21,32867.21

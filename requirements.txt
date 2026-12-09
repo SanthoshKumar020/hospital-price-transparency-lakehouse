@@ -1,0 +1,11 @@
+# Runtime (pinned to the versions verified locally, Dec 2026)
+pyspark==3.5.3
+delta-spark==3.2.1
+
+# Dev / CI
+pytest==9.2.0
+ruff==0.17.6
+
+# Airflow is intentionally NOT in this file: it is only needed to parse
+# dags/hpt_mrf_pipeline.py. Install it separately when validating the DAG:
+#   pip install "apache-airflow==3.0.6"

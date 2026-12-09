@@ -1,0 +1,13 @@
+hospital_id,hospital_name,code_type,code,description,gross_charge,cash_price,setting,effective_date,Aetna,UnitedHealthcare,Blue Cross Blue Shield,Cigna,Medicare,Medicaid
+H007,Empire State University Hospital,CPT,70553,MRI brain with and without contrast,7727.96,5096.06,outpatient,2026-12-01,7650.68,5561.21,6546.55,6534.48,3869.8,4025.9
+H007,Empire State University Hospital,CPT,70551,MRI brain without contrast,5713.17,3292.26,outpatient,2026-12-01,4787.12,4598.05,4413.74,4656.52,2661.2,2864.96
+H007,Empire State University Hospital,CPT,74177,CT abdomen and pelvis with contrast,5593.7,4117.71,outpatient,2026-12-01,4819.78,4285.26,5457.92,4330.09,2312.95,2584.03
+H007,Empire State University Hospital,CPT,71046,"Chest X-ray, 2 views",1024.52,730.04,outpatient,2026-12-01,756.92,884.07,1000.52,763.76,592.94,462.26
+H007,Empire State University Hospital,CPT,76700,"Ultrasound, abdominal, complete",1938.69,1046.29,outpatient,2026-12-01,1898.27,1696.88,1789.32,1575.02,1140.4,971.42
+H007,Empire State University Hospital,CPT,80053,Comprehensive metabolic panel,505.09,323.89,outpatient,2026-12-01,458.46,498.16,409.35,364.68,240.01,242.74
+H007,Empire State University Hospital,CPT,85025,Complete blood count with differential,322.24,207.62,outpatient,2026-12-01,295.45,252.59,276.46,271.38,201.71,157.46
+H007,Empire State University Hospital,CPT,93000,"Electrocardiogram, routine",665.5,474.73,outpatient,2026-12-01,527.8,475.15,658.85,503.31,317.73,281.85
+H007,Empire State University Hospital,CPT,99213,"Office visit, established patient, level 3",636.35,393.16,outpatient,2026-12-01,536.23,500.1,581.07,544.68,308.77,295.87
+H007,Empire State University Hospital,CPT,45378,"Colonoscopy, diagnostic",6535.32,3726.31,outpatient,2026-12-01,4484.73,5705.38,6254.22,5604.03,3408.08,3588.21
+H007,Empire State University Hospital,CPT,43239,Upper GI endoscopy with biopsy,6317.95,4447.96,outpatient,2026-12-01,5789.04,5353.12,6000.45,5650.93,3683.15,2828.7
+H007,Empire State University Hospital,CPT,27447,Total knee arthroplasty,94015.92,69266.36,outpatient,2026-12-01,84167.93,69002.52,90861.68,69004.82,44846.21,48251.49

@@ -1,0 +1,73 @@
+hospital_id,hospital_name,code_type,code,description,payer,plan,gross_charge,cash_price,negotiated_rate,setting,effective_date
+H003,Hillcrest Medical Center,CPT,70553,MRI brain with and without contrast,Aetna,PPO,4490.48,3085.18,4445.58,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70553,MRI brain with and without contrast,UnitedHealthcare,Standard,4490.48,3085.18,3870.63,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70553,MRI brain with and without contrast,Blue Cross Blue Shield,PPO,4490.48,3085.18,4060.31,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70553,MRI brain with and without contrast,Cigna,PPO,4490.48,3085.18,3096.32,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70553,MRI brain with and without contrast,Medicare,HMO,4490.48,3085.18,2154.99,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70553,MRI brain with and without contrast,Medicaid,PPO,4490.48,3085.18,2023.27,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70551,MRI brain without contrast,Aetna,HMO,3083.85,2053.7,2700.45,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70551,MRI brain without contrast,UnitedHealthcare,Standard,3083.85,2053.7,2725.29,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70551,MRI brain without contrast,Blue Cross Blue Shield,Standard,3083.85,2053.7,2702.33,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70551,MRI brain without contrast,Cigna,PPO,3083.85,2053.7,2133.88,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70551,MRI brain without contrast,Medicare,Standard,3083.85,2053.7,1874.18,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,70551,MRI brain without contrast,Medicaid,PPO,3083.85,2053.7,1406.31,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,74177,CT abdomen and pelvis with contrast,Aetna,Standard,2802.51,1741.71,2228.93,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,74177,CT abdomen and pelvis with contrast,UnitedHealthcare,PPO,2802.51,1741.71,2216.28,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,74177,CT abdomen and pelvis with contrast,Blue Cross Blue Shield,PPO,2802.51,1741.71,2524.81,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,74177,CT abdomen and pelvis with contrast,Cigna,HMO,2802.51,1741.71,2493.13,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,74177,CT abdomen and pelvis with contrast,Medicare,HMO,2802.51,1741.71,1723.33,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,74177,CT abdomen and pelvis with contrast,Medicaid,Standard,2802.51,1741.71,1294.07,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,71046,"Chest X-ray, 2 views",Aetna,PPO,608.14,360.8,476.91,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,71046,"Chest X-ray, 2 views",UnitedHealthcare,HMO,608.14,360.8,555.3,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,71046,"Chest X-ray, 2 views",Blue Cross Blue Shield,Standard,608.14,360.8,591.69,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,71046,"Chest X-ray, 2 views",Cigna,Standard,608.14,360.8,535.79,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,71046,"Chest X-ray, 2 views",Medicare,PPO,608.14,360.8,389.35,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,71046,"Chest X-ray, 2 views",Medicaid,HMO,608.14,360.8,246.32,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,76700,"Ultrasound, abdominal, complete",Aetna,PPO,933.5,662.41,896.19,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,76700,"Ultrasound, abdominal, complete",UnitedHealthcare,HMO,933.5,662.41,803.74,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,76700,"Ultrasound, abdominal, complete",Blue Cross Blue Shield,Standard,933.5,662.41,924.16,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,76700,"Ultrasound, abdominal, complete",Cigna,Standard,933.5,662.41,733.31,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,76700,"Ultrasound, abdominal, complete",Medicare,HMO,933.5,662.41,492.96,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,76700,"Ultrasound, abdominal, complete",Medicaid,HMO,933.5,662.41,376.82,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,80053,Comprehensive metabolic panel,Aetna,PPO,334.79,242.67,289.31,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,80053,Comprehensive metabolic panel,UnitedHealthcare,Standard,334.79,242.67,331.44,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,80053,Comprehensive metabolic panel,Blue Cross Blue Shield,PPO,334.79,242.67,331.44,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,80053,Comprehensive metabolic panel,Cigna,HMO,334.79,242.67,297.34,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,80053,Comprehensive metabolic panel,Medicare,Standard,334.79,242.67,235.05,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,80053,Comprehensive metabolic panel,Medicaid,HMO,334.79,242.67,180.73,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,85025,Complete blood count with differential,Aetna,PPO,183.94,113.71,158.63,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,85025,Complete blood count with differential,UnitedHealthcare,Standard,183.94,113.71,154.99,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,85025,Complete blood count with differential,Blue Cross Blue Shield,HMO,183.94,113.71,182.1,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,85025,Complete blood count with differential,Cigna,Standard,183.94,113.71,146.92,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,85025,Complete blood count with differential,Medicare,HMO,183.94,113.71,112.14,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,85025,Complete blood count with differential,Medicaid,HMO,183.94,113.71,79.36,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,93000,"Electrocardiogram, routine",Aetna,PPO,356.77,210.44,261.34,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,93000,"Electrocardiogram, routine",UnitedHealthcare,PPO,356.77,210.44,287.9,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,93000,"Electrocardiogram, routine",Blue Cross Blue Shield,Standard,356.77,210.44,309.51,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,93000,"Electrocardiogram, routine",Cigna,HMO,356.77,210.44,313.2,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,93000,"Electrocardiogram, routine",Medicare,PPO,356.77,210.44,209.06,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,93000,"Electrocardiogram, routine",Medicaid,Standard,356.77,210.44,152.79,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,99213,"Office visit, established patient, level 3",Aetna,Standard,322.71,185.33,271.45,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,99213,"Office visit, established patient, level 3",UnitedHealthcare,PPO,322.71,185.33,291.19,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,99213,"Office visit, established patient, level 3",Blue Cross Blue Shield,Standard,322.71,185.33,265.68,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,99213,"Office visit, established patient, level 3",Cigna,HMO,322.71,185.33,285.59,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,99213,"Office visit, established patient, level 3",Medicare,PPO,322.71,185.33,169.57,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,99213,"Office visit, established patient, level 3",Medicaid,PPO,322.71,185.33,161.85,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,45378,"Colonoscopy, diagnostic",Aetna,HMO,3965.28,2592.99,3167.63,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,45378,"Colonoscopy, diagnostic",UnitedHealthcare,PPO,3965.28,2592.99,3199.79,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,45378,"Colonoscopy, diagnostic",Blue Cross Blue Shield,HMO,3965.28,2592.99,3808.56,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,45378,"Colonoscopy, diagnostic",Cigna,PPO,3965.28,2592.99,3191.24,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,45378,"Colonoscopy, diagnostic",Medicare,PPO,3965.28,2592.99,1983.17,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,45378,"Colonoscopy, diagnostic",Medicaid,PPO,3965.28,2592.99,2026.06,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,43239,Upper GI endoscopy with biopsy,Aetna,HMO,3350.55,1954.28,2599.34,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,43239,Upper GI endoscopy with biopsy,UnitedHealthcare,HMO,3350.55,1954.28,2856.11,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,43239,Upper GI endoscopy with biopsy,Blue Cross Blue Shield,Standard,3350.55,1954.28,3303.39,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,43239,Upper GI endoscopy with biopsy,Cigna,HMO,3350.55,1954.28,2190.88,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,43239,Upper GI endoscopy with biopsy,Medicare,HMO,3350.55,1954.28,1910.53,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,43239,Upper GI endoscopy with biopsy,Medicaid,PPO,3350.55,1954.28,1414.57,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,27447,Total knee arthroplasty,Aetna,PPO,53038.08,36521.14,47562.39,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,27447,Total knee arthroplasty,UnitedHealthcare,PPO,53038.08,36521.14,38947.54,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,27447,Total knee arthroplasty,Blue Cross Blue Shield,HMO,53038.08,36521.14,52714.56,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,27447,Total knee arthroplasty,Cigna,HMO,53038.08,36521.14,39514.56,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,27447,Total knee arthroplasty,Medicare,HMO,53038.08,36521.14,29880.11,outpatient,2026-12-01
+H003,Hillcrest Medical Center,CPT,27447,Total knee arthroplasty,Medicaid,HMO,53038.08,36521.14,28430.11,outpatient,2026-12-01

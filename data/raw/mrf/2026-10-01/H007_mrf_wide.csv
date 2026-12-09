@@ -1,0 +1,13 @@
+hospital_id,hospital_name,code_type,code,description,gross_charge,cash_price,setting,effective_date,Aetna,UnitedHealthcare,Blue Cross Blue Shield,Cigna,Medicare,Medicaid
+H007,Empire State University Hospital,CPT,70553,MRI brain with and without contrast,7619.13,5325.27,outpatient,2026-10-01,7081.54,6166.01,7191.97,6198.58,3712.27,3757.25
+H007,Empire State University Hospital,CPT,70551,MRI brain without contrast,5703.04,3958.97,outpatient,2026-10-01,4999.27,4780.37,5198.81,4867.51,3128.27,2393.63
+H007,Empire State University Hospital,CPT,74177,CT abdomen and pelvis with contrast,5861.84,3607.05,outpatient,2026-10-01,4457.33,5117.58,5174.32,5057.03,3548.69,3195.33
+H007,Empire State University Hospital,CPT,71046,"Chest X-ray, 2 views",918.15,664.81,outpatient,2026-10-01,759.97,671.14,886.05,760.57,564.14,417.64
+H007,Empire State University Hospital,CPT,76700,"Ultrasound, abdominal, complete",1758.58,972.11,outpatient,2026-10-01,1316.17,1491.31,1434.19,1514.02,823.75,827.8
+H007,Empire State University Hospital,CPT,80053,Comprehensive metabolic panel,562.11,415.19,outpatient,2026-10-01,523.05,473.57,537.36,419.6,264.1,304.63
+H007,Empire State University Hospital,CPT,85025,Complete blood count with differential,273.26,177.22,outpatient,2026-10-01,211.5,199.44,230.29,227.69,142.44,139.09
+H007,Empire State University Hospital,CPT,93000,"Electrocardiogram, routine",699.45,476.31,outpatient,2026-10-01,602.65,494.65,562.58,621.9,326.57,318.32
+H007,Empire State University Hospital,CPT,99213,"Office visit, established patient, level 3",635.25,431.31,outpatient,2026-10-01,515.55,579.99,491.0,521.65,390.73,329.07
+H007,Empire State University Hospital,CPT,45378,"Colonoscopy, diagnostic",5940.72,3417.01,outpatient,2026-10-01,4557.7,4429.25,5663.07,4469.1,3469.79,2378.81
+H007,Empire State University Hospital,CPT,43239,Upper GI endoscopy with biopsy,6453.68,3736.28,outpatient,2026-10-01,5448.52,4673.65,5052.91,5510.13,3550.2,2750.15
+H007,Empire State University Hospital,CPT,27447,Total knee arthroplasty,76364.66,53328.77,outpatient,2026-10-01,56978.68,61456.3,67071.81,59521.76,46637.48,38876.21

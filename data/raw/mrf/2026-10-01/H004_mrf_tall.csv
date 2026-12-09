@@ -1,0 +1,73 @@
+hospital_id,hospital_name,code_type,code,description,payer,plan,gross_charge,cash_price,negotiated_rate,setting,effective_date
+H004,Golden Gate General Hospital,CPT,70553,MRI brain with and without contrast,Aetna,PPO,3707.71,2328.43,3128.53,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70553,MRI brain with and without contrast,UnitedHealthcare,HMO,3707.71,2328.43,3040.88,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70553,MRI brain with and without contrast,Blue Cross Blue Shield,HMO,3707.71,2328.43,3612.99,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70553,MRI brain with and without contrast,Cigna,PPO,3707.71,2328.43,2700.22,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70553,MRI brain with and without contrast,Medicare,PPO,3707.71,2328.43,1974.57,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70553,MRI brain with and without contrast,Medicaid,PPO,3707.71,2328.43,1670.02,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70551,MRI brain without contrast,Aetna,Standard,3068.83,1936.01,2802.81,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70551,MRI brain without contrast,UnitedHealthcare,Standard,3068.83,1936.01,2810.31,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70551,MRI brain without contrast,Blue Cross Blue Shield,HMO,3068.83,1936.01,2322.31,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70551,MRI brain without contrast,Cigna,PPO,3068.83,1936.01,2486.42,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70551,MRI brain without contrast,Medicare,HMO,3068.83,1936.01,1395.11,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,70551,MRI brain without contrast,Medicaid,HMO,3068.83,1936.01,1424.83,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,74177,CT abdomen and pelvis with contrast,Aetna,PPO,3121.72,1830.41,2519.83,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,74177,CT abdomen and pelvis with contrast,UnitedHealthcare,Standard,3121.72,1830.41,2497.48,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,74177,CT abdomen and pelvis with contrast,Blue Cross Blue Shield,PPO,3121.72,1830.41,2935.38,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,74177,CT abdomen and pelvis with contrast,Cigna,PPO,3121.72,1830.41,2313.87,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,74177,CT abdomen and pelvis with contrast,Medicare,PPO,3121.72,1830.41,1538.65,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,74177,CT abdomen and pelvis with contrast,Medicaid,Standard,3121.72,1830.41,1468.91,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,71046,"Chest X-ray, 2 views",Aetna,PPO,554.97,311.01,428.2,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,71046,"Chest X-ray, 2 views",UnitedHealthcare,Standard,554.97,311.01,483.86,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,71046,"Chest X-ray, 2 views",Blue Cross Blue Shield,HMO,554.97,311.01,421.81,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,71046,"Chest X-ray, 2 views",Cigna,Standard,554.97,311.01,493.32,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,71046,"Chest X-ray, 2 views",Medicare,Standard,554.97,311.01,328.91,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,71046,"Chest X-ray, 2 views",Medicaid,HMO,554.97,311.01,234.67,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,76700,"Ultrasound, abdominal, complete",Aetna,HMO,795.09,543.76,745.78,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,76700,"Ultrasound, abdominal, complete",UnitedHealthcare,PPO,795.09,543.76,678.91,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,76700,"Ultrasound, abdominal, complete",Blue Cross Blue Shield,PPO,795.09,543.76,629.67,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,76700,"Ultrasound, abdominal, complete",Cigna,HMO,795.09,543.76,709.24,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,76700,"Ultrasound, abdominal, complete",Medicare,HMO,795.09,543.76,373.27,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,76700,"Ultrasound, abdominal, complete",Medicaid,Standard,795.09,543.76,433.09,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,80053,Comprehensive metabolic panel,Aetna,PPO,263.66,146.37,224.75,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,80053,Comprehensive metabolic panel,UnitedHealthcare,PPO,263.66,146.37,207.57,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,80053,Comprehensive metabolic panel,Blue Cross Blue Shield,HMO,263.66,146.37,210.82,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,80053,Comprehensive metabolic panel,Cigna,HMO,263.66,146.37,219.35,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,80053,Comprehensive metabolic panel,Medicare,HMO,263.66,146.37,129.53,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,80053,Comprehensive metabolic panel,Medicaid,HMO,263.66,146.37,136.01,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,85025,Complete blood count with differential,Aetna,Standard,168.8,113.11,152.45,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,85025,Complete blood count with differential,UnitedHealthcare,HMO,168.8,113.11,147.22,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,85025,Complete blood count with differential,Blue Cross Blue Shield,PPO,168.8,113.11,149.08,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,85025,Complete blood count with differential,Cigna,HMO,168.8,113.11,128.55,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,85025,Complete blood count with differential,Medicare,HMO,168.8,113.11,94.54,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,85025,Complete blood count with differential,Medicaid,Standard,168.8,113.11,89.03,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,93000,"Electrocardiogram, routine",Aetna,PPO,370.68,211.7,321.08,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,93000,"Electrocardiogram, routine",UnitedHealthcare,PPO,370.68,211.7,317.16,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,93000,"Electrocardiogram, routine",Blue Cross Blue Shield,PPO,370.68,211.7,294.33,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,93000,"Electrocardiogram, routine",Cigna,HMO,370.68,211.7,330.8,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,93000,"Electrocardiogram, routine",Medicare,PPO,370.68,211.7,205.62,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,93000,"Electrocardiogram, routine",Medicaid,HMO,370.68,211.7,191.34,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,99213,"Office visit, established patient, level 3",Aetna,HMO,306.81,219.41,239.84,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,99213,"Office visit, established patient, level 3",UnitedHealthcare,Standard,306.81,219.41,270.84,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,99213,"Office visit, established patient, level 3",Blue Cross Blue Shield,Standard,306.81,219.41,251.5,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,99213,"Office visit, established patient, level 3",Cigna,PPO,306.81,219.41,225.09,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,99213,"Office visit, established patient, level 3",Medicare,PPO,306.81,219.41,167.79,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,99213,"Office visit, established patient, level 3",Medicaid,HMO,306.81,219.41,140.17,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,45378,"Colonoscopy, diagnostic",Aetna,Standard,3005.88,2164.81,2501.3,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,45378,"Colonoscopy, diagnostic",UnitedHealthcare,PPO,3005.88,2164.81,2631.72,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,45378,"Colonoscopy, diagnostic",Blue Cross Blue Shield,PPO,3005.88,2164.81,2464.56,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,45378,"Colonoscopy, diagnostic",Cigna,HMO,3005.88,2164.81,2507.69,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,45378,"Colonoscopy, diagnostic",Medicare,PPO,3005.88,2164.81,1636.65,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,45378,"Colonoscopy, diagnostic",Medicaid,HMO,3005.88,2164.81,1629.82,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,43239,Upper GI endoscopy with biopsy,Aetna,PPO,2837.84,1969.5,2405.61,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,43239,Upper GI endoscopy with biopsy,UnitedHealthcare,Standard,2837.84,1969.5,2417.65,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,43239,Upper GI endoscopy with biopsy,Blue Cross Blue Shield,HMO,2837.84,1969.5,2633.4,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,43239,Upper GI endoscopy with biopsy,Cigna,PPO,2837.84,1969.5,2424.78,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,43239,Upper GI endoscopy with biopsy,Medicare,Standard,2837.84,1969.5,1418.98,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,43239,Upper GI endoscopy with biopsy,Medicaid,PPO,2837.84,1969.5,1429.61,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,27447,Total knee arthroplasty,Aetna,PPO,44120.04,29397.67,37382.86,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,27447,Total knee arthroplasty,UnitedHealthcare,PPO,44120.04,29397.67,35014.14,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,27447,Total knee arthroplasty,Blue Cross Blue Shield,HMO,44120.04,29397.67,39160.82,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,27447,Total knee arthroplasty,Cigna,PPO,44120.04,29397.67,36823.82,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,27447,Total knee arthroplasty,Medicare,PPO,44120.04,29397.67,22153.82,outpatient,2026-10-01
+H004,Golden Gate General Hospital,CPT,27447,Total knee arthroplasty,Medicaid,Standard,44120.04,29397.67,18446.52,outpatient,2026-10-01

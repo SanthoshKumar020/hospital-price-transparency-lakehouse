@@ -1,0 +1,13 @@
+hospital_id,hospital_name,code_type,code,description,gross_charge,cash_price,setting,effective_date,Aetna,UnitedHealthcare,Blue Cross Blue Shield,Cigna,Medicare,Medicaid
+H008,Hudson River Community Hospital,CPT,70553,MRI brain with and without contrast,3566.96,2431.88,outpatient,2026-10-01,2943.99,2544.6,3430.79,2963.93,2037.12,1466.1
+H008,Hudson River Community Hospital,CPT,70551,MRI brain without contrast,2158.16,1449.55,outpatient,2026-10-01,1616.51,1811.29,2002.85,1939.79,1079.37,1059.26
+H008,Hudson River Community Hospital,CPT,74177,CT abdomen and pelvis with contrast,2109.37,1456.22,outpatient,2026-10-01,1834.54,1811.07,1808.82,1626.41,1092.2,873.83
+H008,Hudson River Community Hospital,CPT,71046,"Chest X-ray, 2 views",422.08,288.29,outpatient,2026-10-01,396.47,381.16,326.19,295.67,243.36,220.23
+H008,Hudson River Community Hospital,CPT,76700,"Ultrasound, abdominal, complete",736.55,491.49,outpatient,2026-10-01,625.47,535.39,713.28,641.52,337.89,360.95
+H008,Hudson River Community Hospital,CPT,80053,Comprehensive metabolic panel,232.73,154.9,outpatient,2026-10-01,175.85,174.39,194.92,177.08,127.44,122.6
+H008,Hudson River Community Hospital,CPT,85025,Complete blood count with differential,143.36,102.31,outpatient,2026-10-01,125.48,101.18,137.25,98.4,81.64,77.16
+H008,Hudson River Community Hospital,CPT,93000,"Electrocardiogram, routine",271.47,159.16,outpatient,2026-10-01,230.82,194.18,246.57,190.08,132.09,127.06
+H008,Hudson River Community Hospital,CPT,99213,"Office visit, established patient, level 3",232.86,142.59,outpatient,2026-10-01,209.26,193.55,183.7,160.89,115.56,107.95
+H008,Hudson River Community Hospital,CPT,45378,"Colonoscopy, diagnostic",2901.3,1836.05,outpatient,2026-10-01,2592.71,2251.23,2381.42,2351.47,1634.63,1256.49
+H008,Hudson River Community Hospital,CPT,43239,Upper GI endoscopy with biopsy,2949.37,1654.47,outpatient,2026-10-01,2328.02,2562.46,2425.45,2010.59,1543.14,1347.95
+H008,Hudson River Community Hospital,CPT,27447,Total knee arthroplasty,40329.86,26216.53,outpatient,2026-10-01,36515.71,31753.94,30673.91,31503.51,24059.13,18728.89

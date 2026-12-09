@@ -1,0 +1,12 @@
+hospital_id,hospital_name,city,state,beds,star_rating,hcahps_stars,readmission_rate
+H001,Riverside General Hospital,Austin,TX,420,2,3,0.162
+H002,Lakeside Community Hospital,Dallas,TX,334,4,3,0.135
+H003,Hillcrest Medical Center,Houston,TX,580,4,2,0.166
+H004,Golden Gate General Hospital,San Francisco,CA,640,3,5,0.124
+H005,Sunset Valley Hospital,Los Angeles,CA,455,3,3,0.186
+H006,Bayview Memorial Hospital,San Diego,CA,380,4,2,0.099
+H007,Empire State University Hospital,New York,NY,720,1,4,0.175
+H008,Hudson River Community Hospital,Albany,NY,265,4,2,0.163
+H009,Long Island Care Hospital,Buffalo,NY,340,2,5,0.098
+H010,Cedar Creek Regional Hospital,San Antonio,TX,295,4,4,0.148
+H011,Magnolia Springs Hospital,Fort Worth,TX,210,2,2,0.156
